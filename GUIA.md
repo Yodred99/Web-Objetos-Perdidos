@@ -20,19 +20,19 @@
 
 
 
-*1.* Como *usuario*, quiero poder registrarme e iniciar sesión para tener un perfil y tener mi información de usuario.
-*2.* Como *usuario*, quiero tener la posibilidad de crear una publicación con foto, nombre y categoría de algún artículo que haya encontrado.
-*3.* Como *usuario*, quiero tener la posibilidad de crear una publicación con descripción, nombre y categoría de algún artículo que haya perdido.
-*4.* Como *usuario*, quiero poder editar o eliminar una publicacion que yo haya creado.
-*5.* Como *administrador*, quiero tener la capacidad de crear una comunidad para que los usuarios se puedan registrar dentro de ella.
-*6.* Como *usuario*, quiero marcar a que comunidad petenezco dentro de la aplicacion para ver solo anuncios de ese entorno.
-*7.* Como *usuario*, quiero tener la posibilidad de ver todos los objetos que se han registrado en el feed de la aplicacion dentro de mis comunidades registradas.
-*8.* Como *usuario*, quiero ver en las publicaciones el nombre, foto y categoría de los articulos.
-*9.* Como *usuario*, quiero tener un botón que abra un panel de notificaciones para ver anuncios de la aplicación, artículos prontos a vencer y si alguien respondió uno de mis anuncios.
-*10.* Como *usuario*, quiero un sistema de recompensas centrado en iniciar sesión, realizar publicaciones, encontrar objetos y usar otras funcionalidades dentro de la app.
-*11.* Como *usuario*, quiero tener la posibilidad de usar esas recompensas para personalizar mi experiencia dentro de la app.
-*12* Como *usuario*, quiero que cuando un articulo se marca como encontrado se elimine del feed.
-*13.* Como *administrador*, quiero estipular un tiempo de vencimiento para las publicaciones y que estas se eliminen cuando se acabe dicho tiempo.
+*1.* Como *usuario*, quiero poder registrarme e iniciar sesión para tener un perfil y tener mi información de usuario.<br>
+*2.* Como *usuario*, quiero tener la posibilidad de crear una publicación con foto, nombre y categoría de algún artículo que haya encontrado.<br>
+*3.* Como *usuario*, quiero tener la posibilidad de crear una publicación con descripción, nombre y categoría de algún artículo que haya perdido.<br>
+*4.* Como *usuario*, quiero poder editar o eliminar una publicacion que yo haya creado.<br>
+*5.* Como *administrador*, quiero tener la capacidad de crear una comunidad para que los usuarios se puedan registrar dentro de ella.<br>
+*6.* Como *usuario*, quiero marcar a que comunidad petenezco dentro de la aplicacion para ver solo anuncios de ese entorno.<br>
+*7.* Como *usuario*, quiero tener la posibilidad de ver todos los objetos que se han registrado en el feed de la aplicacion dentro de mis comunidades registradas.<br>
+*8.* Como *usuario*, quiero ver en las publicaciones el nombre, foto y categoría de los articulos.<br>
+*9.* Como *usuario*, quiero tener un botón que abra un panel de notificaciones para ver anuncios de la aplicación, artículos prontos a vencer y si alguien respondió uno de mis anuncios.<br>
+*10.* Como *usuario*, quiero un sistema de recompensas centrado en iniciar sesión, realizar publicaciones, encontrar objetos y usar otras funcionalidades dentro de la app.<br>
+*11.* Como *usuario*, quiero tener la posibilidad de usar esas recompensas para personalizar mi experiencia dentro de la app.<br>
+*12* Como *usuario*, quiero que cuando un articulo se marca como encontrado se elimine del feed.<br>
+*13.* Como *administrador*, quiero estipular un tiempo de vencimiento para las publicaciones y que estas se eliminen cuando se acabe dicho tiempo.<br>
 
 
 
